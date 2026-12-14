@@ -1,0 +1,11 @@
+# NumberChecker iMessage System Checker
+
+The [standard iMessage export](https://github.com/numberchecker-ai/imessage-checker-api) contains a phone number and activation status. The System export also describes device and software ranges and activation timing.
+
+- Product: https://numberchecker.ai/products/imessage-system-checker
+- API documentation: https://docs.numberchecker.ai/imessage-system-checker
+- CSV header: number,activated,system_version,device_model,last_activated,last_activated_days,device_count
+- Sample data: fictional
+- Results expire 60 days after task creation.
+
+- `system_version` and `device_model` can contain ranges or an unknown value. Keep these as text.
